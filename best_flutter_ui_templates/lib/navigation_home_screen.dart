@@ -71,6 +71,7 @@ class _NavigationHomeScreenState extends State<NavigationHomeScreen> {
             screenView = InviteFriend();
           });
           break;
+
         default:
           break;
       }
